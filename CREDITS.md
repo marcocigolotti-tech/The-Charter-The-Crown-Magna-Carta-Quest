@@ -19,4 +19,4 @@ The manuscript images below were provided for this classroom resource. Their fil
 - `1225-national-archives.jpg` — The National Archives, reference C 6257/3, 1225 Magna Carta.
 - `1297-australian-copy.jpg` — 1297 Magna Carta copy in Australia. Image supplied for the resource.
 
-This classroom quiz is an educational resource. The page footer includes the requested credit: “Creato con il supporto di AI · Prof. Marco Cigolotti”.
+This classroom quiz is an educational resource. The page footer includes the requested credit: “CIGO STUDIO · Prof. Marco Cigolotti · Creato con il supporto di AI”.

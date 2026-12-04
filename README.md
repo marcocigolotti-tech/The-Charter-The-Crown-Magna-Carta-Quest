@@ -28,3 +28,5 @@ The audio control uses the browser’s built-in speech synthesis; available voic
 **Accessible bilingual quiz on Magna Carta and the British political system, with historical charter images, random questions and read-aloud.**
 
 See `CREDITS.md` for source notes and image attributions.
+
+Brand and creator credit shown in the page footer: **CIGO STUDIO · Prof. Marco Cigolotti · Creato con il supporto di AI**.
