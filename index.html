@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10283a">
+  <meta name="description" content="An accessible English quiz on Magna Carta and the British political system, with historical charter images and audio read-aloud.">
+  <title>The Charter &amp; The Crown — Magna Carta Quest</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="The Charter and the Crown home"><span class="brand-mark">✦</span><span>HISTORY QUEST <small>BRITAIN • 1215–TODAY</small></span></a>
+    <div class="toolbar">
+      <button id="languageBtn" class="tool-button" type="button" aria-label="Switch language">🇮🇹 Italiano</button>
+      <button id="textBtn" class="tool-button" type="button" aria-pressed="false">A+ <span data-i18n="largeText">Large text</span></button>
+      <button id="soundBtn" class="tool-button" type="button" aria-pressed="false">🔊 <span data-i18n="soundOn">Sound: on</span></button>
+    </div>
+  </header>
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow" data-i18n="eyebrow">A journey through power, law and liberty</p>
+        <h1><span data-i18n="title1">THE CHARTER</span><br><em data-i18n="title2">&amp; THE CROWN</em></h1>
+        <p class="intro" data-i18n="intro">Discover Magna Carta and the British political system. Study the real documents, then prove what you know.</p>
+        <div class="hero-actions"><button id="startBtn" class="primary" type="button"><span data-i18n="start">Start the quest</span> <span aria-hidden="true">→</span></button><span class="round-note" data-i18n="roundNote">12 questions • new round every time</span></div>
+        <div class="hero-facts"><span>📜 <b>1215</b> <span data-i18n="fact1">Runnymede</span></span><span>👑 <b>Charles III</b> <span data-i18n="fact2">King today</span></span></div>
+      </div>
+      <div class="hero-art" aria-label="Magna Carta manuscript image"><div class="seal">✦<br><small>1215</small></div><img src="images/1215-british-library.jpg" alt="The 1215 Magna Carta, manuscript held by the British Library"><div class="art-label" data-i18n="heroCaption">THE 1215 CHARTER • A SURVIVING WITNESS</div></div>
+      <div class="hero-ornament" aria-hidden="true">✦</div>
+    </section>
+
+    <section id="quiz" class="quiz-section" aria-live="polite">
+      <div class="section-heading"><div><p class="eyebrow" data-i18n="challenge">YOUR CHALLENGE</p><h2 data-i18n="quizHeading">Ready to test your knowledge?</h2></div><div class="score-pill">🏆 <span id="scoreLabel">0 / 12</span></div></div>
+      <div id="quizPanel" class="quiz-panel" hidden>
+        <div class="quiz-meta"><span id="questionCount">QUESTION 1 / 12</span><span id="topicTag">MAGNA CARTA</span></div>
+        <div class="progress-track"><div id="progressBar" class="progress-bar"></div></div>
+        <div id="questionContent" class="question-content"></div>
+        <div class="quiz-controls"><button id="readBtn" class="secondary" type="button">🔊 <span data-i18n="readQuestion">Read question</span></button><button id="nextBtn" class="primary" type="button" disabled><span data-i18n="next">Next question</span> →</button></div>
+      </div>
+      <div id="welcomeCard" class="welcome-card"><div class="welcome-icon">⚔️</div><div><h3 data-i18n="welcomeTitle">A royal challenge awaits</h3><p data-i18n="welcomeText">Answer 12 questions selected at random from a set of 30. Choose carefully: the explanation appears after every answer.</p></div><button id="startBtn2" type="button" class="outline" data-i18n="begin">Begin</button></div>
+      <div id="resultPanel" class="result-card" hidden></div>
+    </section>
+
+    <section class="timeline-section">
+      <div class="section-heading"><div><p class="eyebrow" data-i18n="timelineLabel">THE CHARTER THROUGH TIME</p><h2 data-i18n="timelineTitle">One document. Many reissues.</h2></div><p class="section-note" data-i18n="timelineIntro">Explore images of surviving Magna Carta copies and later reissues.</p></div>
+      <div class="timeline" id="timeline"></div>
+    </section>
+
+    <section class="learn-section">
+      <div class="learn-copy"><p class="eyebrow" data-i18n="learnLabel">BEFORE YOU PLAY</p><h2 data-i18n="learnTitle">The story in a nutshell</h2><p data-i18n="learnText">Magna Carta was agreed by King John and rebel barons at Runnymede in 1215. It did not create modern democracy, and most people had no political voice. But it established an influential principle: the king was subject to the law. Reissued under later kings, the charter helped shape ideas about justice and limits on power.</p><a class="text-link" href="CREDITS.md" data-i18n="sourcesLink">Sources &amp; image credits →</a></div>
+      <div class="learn-card"><div class="crown-icon">♔</div><div><h3 data-i18n="systemTitle">Britain’s political system</h3><p data-i18n="systemText">The UK is a parliamentary democracy and constitutional monarchy. The monarch is head of state; the Prime Minister leads the government. Parliament includes the House of Commons, the House of Lords and the Crown.</p><span class="current-tag">👑 <span data-i18n="kingTag">The monarch today: King Charles III</span></span></div></div>
+    </section>
+  </main>
+  <footer><span>📜 THE CHARTER &amp; THE CROWN</span><span>Creato con il supporto di AI · Prof. Marco Cigolotti</span><span>© <span id="year"></span></span></footer>
+  <script src="app.js"></script>
+</body>
+</html>
